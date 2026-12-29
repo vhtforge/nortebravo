@@ -1297,12 +1297,12 @@ body::before {
     justify-content: center;
     gap: 6px;
 
-    width: 75px;
+    width: 128px;
 }
 
 .qr-image {
-    width: 65px;
-    height: 65px;
+    width: 128px;
+    height: 128px;
     padding: 4px;
 
     background-color: var(--color-cream);
