@@ -40,7 +40,7 @@ body {
     top: 0;
     left: 0;
     width: 100%;
-    z-index: 1000;
+    z-index: 997;
 
     /* background-color: var(--color-dark);  En caso de quitar la tramsparencia */
     background: linear-gradient(
