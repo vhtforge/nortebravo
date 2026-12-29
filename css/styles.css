@@ -678,8 +678,8 @@ body {
     margin: auto;
 
     display: grid;
-    grid-template-columns: 1.5fr 1fr 1fr 1fr;
-    gap: 40px;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr auto;
+    gap: 30px;
 
     padding-bottom: 45px;
 }
