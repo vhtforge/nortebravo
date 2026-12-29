@@ -65,8 +65,8 @@ async function initializePage() {
 
     initializeNavigation();
     setActiveNavigation();
+    initializeCitySlideshow();
 }
-
 
 // Menú móvil
 function initializeNavigation() {
@@ -139,6 +139,3 @@ function initializeCitySlideshow() {
 
 // Ejecutar inicialización
 initializePage().catch(console.error);
-initializeNavigation();
-setActiveNavigation();
-initializeCitySlideshow();
