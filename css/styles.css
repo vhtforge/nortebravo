@@ -536,7 +536,7 @@ body {
 }
 
 /* Introducción */
-
+/*
 .menu-intro {
     text-align: center;
     padding: 100px 20px 70px;
@@ -554,7 +554,7 @@ body {
     color: #D7C7B3;
     font-size: 15px;
 }
-
+*/
 /* Contenedor general */
 
 .menu-container {
@@ -626,9 +626,10 @@ body {
 
 @media (max-width: 768px) {
 
+   /*
     .menu-intro {
         padding: 55px 20px 40px;
-    }
+    } */
 
     .menu-container {
         padding: 40px 22px 65px;
