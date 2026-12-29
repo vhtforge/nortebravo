@@ -524,8 +524,8 @@ body {
 ================================= */
 
 .menu-page {
-    padding-top: 85px;
-    background-color: var(--color-dark);
+    /* padding-top: 85px; */
+    background-color: var(--color-cream);
     min-height: 100vh;
 }
 
