@@ -318,20 +318,21 @@ body {
 }
 
 .about-image {
-    min-height: 400px;
-
+    width: 100%;
+    max-width: 700px;
+    max-height: 420px;
+    overflow: hidden;
     display: flex;
     align-items: center;
     justify-content: center;
-
     background: linear-gradient(
         135deg,
         #8A6245,
         #30251F
     );
-
     border-radius: 5px;
 }
+
 
 .about-content {
     max-width: 520px;
@@ -1193,24 +1194,34 @@ body {
     object-fit: cover;
 }
 
-/* El fuego reúne, el sabor permanece */
+/* Fotografía principal */
+
+.hero-image .image-placeholder {
+    width: 100%;
+    max-width: 700px;
+    max-height: 420px;
+    overflow: hidden;
+}
 
 .home-hero-photo {
     display: block;
-    width: 700px;
-    height: 420px;
-    max-width: 100%;
+    width: 100%;
+    height: auto;
+    max-height: 420px;
     object-fit: cover;
     object-position: center;
 }
 
-/* El sabor comienza con el fuego */
+/* Esencia Negocio - Seccion Inferior */
 
 .home-about-photo {
     display: block;
-    width: 560px;
-    height: 560px;
-    max-width: 100%;
+    width: 100%;
+    height: auto;
+    max-height: 420px;
     object-fit: cover;
-    object-position: center;
 }
+
+
+
+
