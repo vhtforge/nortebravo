@@ -533,7 +533,7 @@ body {
 
 .menu-intro {
     text-align: center;
-    padding: 75px 20px 55px;
+    padding: 100px 20px 55px;
     background-color: var(--color-dark);
     color: var(--color-cream);
 }
@@ -778,7 +778,7 @@ body {
 
 .contact-intro {
     text-align: center;
-    padding: 70px 20px;
+    padding: 100px 20px 70px;
     background-color: var(--color-dark);
     color: var(--color-cream);
 }
@@ -1233,22 +1233,3 @@ body {
 
 
 
-/* BASE CAFE DETRÁS DEL HEADER */
-body::before {
-    content: "";
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 85px;
-    background-color: var(--color-dark);
-    z-index: 999;
-    pointer-events: none;
-}
-
-/* ALTURA PARA MOVILES */
-@media (max-width: 768px) {
-    body::before {
-        height: 75px;
-    }
-}
