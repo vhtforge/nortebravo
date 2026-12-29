@@ -535,26 +535,6 @@ body {
     min-height: 100vh;
 }
 
-/* Introducción */
-/*
-.menu-intro {
-    text-align: center;
-    padding: 100px 20px 70px;
-    background-color: var(--color-dark);
-    color: var(--color-cream);
-}
-
-.menu-intro h1 {
-    font-family: Georgia, serif;
-    font-size: clamp(38px, 5vw, 55px);
-    margin: 18px 0;
-}
-
-.menu-intro p {
-    color: #D7C7B3;
-    font-size: 15px;
-}
-*/
 /* Contenedor general */
 
 .menu-container {
@@ -768,27 +748,6 @@ body {
     min-height: 100vh;
 }
 
-/* Encabezado */
-
-/*
-.contact-intro {
-    text-align: center;
-    padding: 100px 20px 70px;
-    background-color: var(--color-dark);
-    color: var(--color-cream);
-}
-
-.contact-intro h1 {
-    font-family: Georgia, serif;
-    font-size: clamp(34px, 5vw, 50px);
-    margin: 18px 0;
-}
-
-.contact-intro p {
-    color: #D7C7B3;
-}
-*/
-
 /* Información y mapa */
 
 .contact-section {
@@ -950,7 +909,7 @@ body {
    PÁGINA NOSOTROS
 ================================= */
 
-/* Portada editorial */
+/* Encabezado: Menú, About & Contact */
 
 .hero-intro {
     height: 400px;
