@@ -115,5 +115,30 @@ function setActiveNavigation() {
 }
 
 
+// Carrusel de fotografías de Contacto
+function initializeCitySlideshow() {
+
+    const slides = document.querySelectorAll(".city-slide");
+
+    if (slides.length < 2) return;
+
+    let currentSlide = 0;
+
+    setInterval(() => {
+
+        slides[currentSlide].classList.remove("active");
+
+        currentSlide = (currentSlide + 1) % slides.length;
+
+        slides[currentSlide].classList.add("active");
+
+    }, 5000);
+
+}
+
+
 // Ejecutar inicialización
 initializePage().catch(console.error);
+initializeNavigation();
+setActiveNavigation();
+initializeCitySlideshow();
