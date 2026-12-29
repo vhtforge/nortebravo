@@ -750,27 +750,13 @@ body {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* =================================
    PÁGINA DE CONTACTO
 ================================= */
 
 .contact-page {
     padding-top: 85px;
-    background-color: var(--color-cream);
+    background-color: var(--color-dark);
     min-height: 100vh;
 }
 
