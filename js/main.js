@@ -66,6 +66,7 @@ async function initializePage() {
     initializeNavigation();
     setActiveNavigation();
     initializeCitySlideshow();
+    initializeFeaturedDishes();
 }
 
 // Menú móvil
@@ -135,6 +136,70 @@ function initializeCitySlideshow() {
     }, 5000);
 
 }
+
+
+
+
+
+
+
+
+
+
+// Cargar favoritos de la casa desde JSON
+async function initializeFeaturedDishes() {
+
+    const container = document.getElementById("featured-grid");
+
+    // Si la página no tiene favoritos, no hacer nada
+    if (!container) return;
+
+    try {
+
+        const response = await fetch("data/favoritos.json");
+
+        if (!response.ok) {
+            throw new Error("No se pudo cargar favoritos.json");
+        }
+
+        const dishes = await response.json();
+
+        container.innerHTML = "";
+
+        dishes.forEach((dish, index) => {
+
+            const card = document.createElement("article");
+            card.className = "dish-card";
+
+            card.innerHTML = `
+                <div class="dish-image dish-image-${index + 1}">
+                    <img src="${dish.imagen}" alt="${dish.alt}">
+                </div>
+
+                <div class="dish-info">
+                    <h3></h3>
+                    <p></p>
+                    <span class="dish-price"></span>
+                </div>
+            `;
+
+            card.querySelector("h3").textContent = dish.nombre;
+            card.querySelector("p").textContent = dish.descripcion;
+            card.querySelector(".dish-price").textContent =
+                `$${dish.precio}`;
+
+            container.appendChild(card);
+
+        });
+
+    } catch (error) {
+        console.error("Error al cargar los favoritos:", error);
+    }
+}
+
+
+
+
 
 
 // Ejecutar inicialización
