@@ -192,24 +192,26 @@ body {
 /* Texto principal */
 
 .hero-content {
+    width: 100%;
     max-width: 550px;
+    min-width: 0;
 }
 
 .hero-label {
     color: var(--color-copper);
-    font-size: 12px;
-    letter-spacing: 4px;
+    font-size: clamp(10px, 1vw, 12px);
+    letter-spacing: clamp(2px, 0.3vw, 4px);
 }
 
 .hero-content h1 {
-    font-size: clamp(38px, 5vw, 65px);
+    font-size: clamp(28px, 5vw, 65px);
     margin: 20px 0;
-    letter-spacing: 3px;
+    letter-spacing: clamp(1px, 0.3vw, 3px);
 }
 
 .hero-slogan {
     font-family: Georgia, serif;
-    font-size: clamp(24px, 3vw, 36px);
+    font-size: clamp(20px, 3vw, 36px);
     font-style: italic;
     line-height: 1.4;
     margin-bottom: 35px;
