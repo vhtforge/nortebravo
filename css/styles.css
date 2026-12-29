@@ -1080,5 +1080,96 @@ body {
     .values-section {
         padding: 65px 20px;
     }
+}
 
+
+/* =================================
+   IDENTIDAD GRÁFICA - NORTE BRAVO
+================================= */
+
+/* Header */
+
+.site-header .brand {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-emblem {
+    display: block;
+    width: 45px;
+    height: 45px;
+    max-width: 45px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.brand-wordmark {
+    display: block;
+    width: 145px;
+    height: auto;
+    object-fit: contain;
+}
+
+.brand-subtitle {
+    margin-top: 3px;
+}
+
+/* Footer */
+
+.footer-brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+}
+
+.footer-emblem {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.footer-wordmark {
+    display: block;
+    width: 175px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Adaptación móvil */
+
+@media (max-width: 768px) {
+
+    .brand-emblem {
+        width: 38px;
+        height: 38px;
+    }
+
+    .brand-wordmark {
+        width: 125px;
+    }
+
+    .brand-subtitle {
+        font-size: 9px;
+    }
+
+    .footer-brand-logo {
+        justify-content: center;
+    }
+
+    .footer-emblem {
+        width: 65px;
+        height: 65px;
+    }
+
+    .footer-wordmark {
+        width: 155px;
+    }
 }
