@@ -1208,8 +1208,8 @@ body {
 
 .home-about-photo {
     display: block;
-    width: 400px;
-    height: 250px;
+    width: 560px;
+    height: 560px;
     max-width: 100%;
     object-fit: cover;
     object-position: center;
