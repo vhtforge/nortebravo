@@ -1,22 +1,22 @@
-[
+
     {
         "nombre": "Corte Norte Bravo",
         "descripcion": "Jugoso corte de res preparado a la parrilla.",
-        "precio": "$500",
+        "precio": "500",
         "imagen": "images/gallery/home/corte-casa.png",
         "alt": "Corte de la Casa"
     },
     {
         "nombre": "Arrachera",
         "descripcion": "Marinada y asada al punto perfecto.",
-        "precio": "$400",
+        "precio": "400",
         "imagen": "images/gallery/home/promo.png",
         "alt": "Arrachera"
     },
     {
         "nombre": "Costillas BBQ",
         "descripcion": "Costillas suaves con salsa barbecue.",
-        "precio": "$350",
+        "precio": "350",
         "imagen": "images/gallery/home/platillo-dia.png",
         "alt": "Costillas BBQ"
     }
