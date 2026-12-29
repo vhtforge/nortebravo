@@ -1208,6 +1208,7 @@ body {
     max-width: 700px;
     max-height: 420px;
     overflow: hidden;
+    border-radius: 8px;
 }
 
 .home-hero-photo {
@@ -1217,6 +1218,7 @@ body {
     max-height: 420px;
     object-fit: cover;
     object-position: center;
+    border-radius: 8px;
 }
 
 /* Esencia Negocio - Seccion Inferior */
