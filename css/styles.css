@@ -36,6 +36,7 @@ body {
     width: 100%;
     z-index: 1000;
 
+    /* background-color: var(--color-dark);  En caso de quitar la tramsparencia */
     background: linear-gradient(
     to bottom,
     var(--color-dark) 0%,
@@ -43,7 +44,7 @@ body {
     rgba(48, 37, 31, 0.65) 75%,
     rgba(48, 37, 31, 0.25) 100%);
    
-    border-bottom: 2px solid var(--color-copper);
+    /* border-bottom: 2px solid var(--color-copper);  En caso de quitar la tramsparencia */
 }
 
 .header-container {
