@@ -1,82 +1,88 @@
-
 # NORTE BRAVO — Carnes & Parrilladas
 
-Sitio web oficial de **Norte Bravo**, un concepto gastronómico enfocado en carnes y parrilladas.
+**The fire brings people together, the flavor remains.**
 
-El proyecto consiste en un sitio web estático, desarrollado con HTML, CSS y JavaScript, y publicado mediante GitHub Pages.
+Norte Bravo is a restaurant website project focused on showcasing its brand identity, digital menu, featured dishes, and contact information.
 
-> El fuego reúne, el sabor permanece.
+The website is built with standard web technologies and hosted on GitHub Pages. It is designed to be lightweight, responsive, and easy to maintain through manually updated HTML, CSS, JavaScript, and JSON files.
+
+**Live Website:** https://vhtforge.github.io/nortebravo/  
+**GitHub Repository:** https://github.com/vhtforge/nortebravo
 
 ---
 
-## 1. Información del proyecto
+## 1. Project Overview
 
-| Propiedad | Descripción |
+| Property | Description |
 |---|---|
-| Proyecto | Norte Bravo |
-| Tipo | Sitio web multipágina |
-| Categoría | Restaurante |
-| Ubicación | Nuevo Laredo, Tamaulipas, México |
-| Tecnologías | HTML5, CSS3 y JavaScript |
-| Datos dinámicos | Archivos JSON |
+| Project | Norte Bravo |
+| Business | Carnes & Parrilladas |
+| Location | Nuevo Laredo, Tamaulipas, Mexico |
+| Project Type | Static Restaurant Website |
+| Languages | Spanish (website content) / English (documentation) |
 | Hosting | GitHub Pages |
-| Backend | No requiere |
+| Frontend | HTML5, CSS3, JavaScript |
+| Data Format | JSON |
+| Backend | None |
+| Database | None |
 
-**Sitio web:** https://vhtforge.github.io/nortebravo/
-
-**Repositorio:** https://github.com/vhtforge/nortebravo
+The website provides visitors with information about the restaurant, its menu, brand identity, and contact channels.
 
 ---
 
-## 2. Identidad visual
+## 2. Brand Identity
 
-La identidad de Norte Bravo utiliza un estilo rústico contemporáneo, con una combinación de tonos cálidos, elementos de parrilla y una presentación editorial.
+Norte Bravo follows a contemporary rustic visual style inspired by traditional grilling and warm hospitality.
 
-### Paleta de colores
+### Color Palette
 
-| Color | Código | Uso |
+| Color | Hex Code | Usage |
 |---|---|---|
-| Carbón | `#30251F` | Fondos oscuros |
-| Crema | `#F4E8D6` | Fondos claros |
-| Terracota | `#A65D3B` | Acentos |
-| Cobre | `#B58A59` | Detalles y elementos de marca |
-| Olivo | `#697451` | Acentos secundarios |
+| Charcoal | `#30251F` | Main dark backgrounds |
+| Cream | `#F4E8D6` | Light backgrounds |
+| Terracotta | `#A65D3B` | Accent elements |
+| Copper | `#B58A59` | Brand details and highlights |
+| Olive | `#697451` | Secondary accents |
 
-### Elementos de marca
+### Brand Assets
 
-Los recursos gráficos se encuentran en `images/logo/`.
+The main brand assets are stored in `images/logo/`.
 
-- Emblema geométrico de cabeza de toro.
-- Wordmark NORTE BRAVO.
-- Versiones del logotipo en diferentes tamaños.
+They include:
+- Geometric bull emblem.
+- NORTE BRAVO wordmark.
+- Multiple logo sizes for different layouts.
 
-Los archivos originales de identidad deben conservarse para mantener la consistencia visual del sitio.
+The original brand assets should be preserved to maintain visual consistency.
 
----
-
-## 3. Estructura del sitio
-
-El sitio está dividido en cuatro páginas principales:
-
-| Archivo | Descripción |
-|---|---|
-| `index.html` | Página de inicio |
-| `menu.html` | Menú del restaurante |
-| `nosotros.html` | Historia e identidad de la marca |
-| `contacto.html` | Información de contacto y ubicación |
-
-### Componentes compartidos
-
-Los elementos comunes se encuentran separados para evitar repetir código:
-
-- `components/header.html`: encabezado y navegación.
-- `components/footer.html`: pie de página, redes sociales y código QR.
-
-Estos componentes se cargan dinámicamente mediante JavaScript.
+**Brand Motto:**  
+*El fuego reúne, el sabor permanece.*
 
 ---
 
-## 4. Estructura de carpetas
+## 3. Website Structure
+
+The website consists of four main pages:
+
+| Page | File | Description |
+|---|---|---|
+| Home | `index.html` | Main presentation and featured dishes |
+| Menu | `menu.html` | Digital restaurant menu |
+| About Us | `nosotros.html` | Brand story and identity |
+| Contact | `contacto.html` | Contact information and location |
+
+### Shared Components
+
+The website uses reusable HTML components to avoid duplicating common elements.
+
+- `components/header.html` — Main navigation and branding.
+- `components/footer.html` — Restaurant information, social media links, and menu QR code.
+
+These components are loaded dynamically using JavaScript and the Fetch API.
+
+---
+
+## 4. Project Directory
 
 ```text
 nortebravo/
@@ -102,218 +108,294 @@ nortebravo/
 │
 ├── data/
 │   ├── brand.json
-│   ├── menu.json
-│   └── favoritos.json
+│   ├── favoritos.json
+│   └── menu.json
 │
 ├── images/
 │   ├── logo/
 │   ├── portada/
-│   ├── menu/
+│   ├── icons/
 │   └── gallery/
 │       ├── home/
 │       ├── about/
 │       └── contact/
 │
-├── favicon.jpg
+├── favicon.png
 └── README.md
 ```
 
 ---
 
-## 5. Administración del contenido
+## 5. Content Management
 
-Una de las características del proyecto es mantener la información separada de la presentación visual.
+Website content is separated from its presentation whenever possible.
 
-Esto permite actualizar contenido sin tener que modificar directamente los archivos HTML.
+JSON files are used to centralize information and make updates easier without modifying the HTML or JavaScript code.
 
-### Menú del restaurante
+### 5.1 Restaurant Menu
 
-Archivo: `data/menu.json`
+**File:** `data/menu.json`
 
-Contiene la información de las categorías y platillos del restaurante.
+Contains the restaurant's menu information, including categories and dishes.
 
-Se puede modificar para:
+It can be manually edited to:
+- Add or remove dishes.
+- Update dish names and descriptions.
+- Change prices.
+- Modify categories.
+- Update image paths.
+- Adjust portions and additional information.
 
-- Agregar platillos.
-- Editar nombres y descripciones.
-- Actualizar precios.
-- Modificar categorías.
-- Cambiar imágenes.
-- Actualizar notas y porciones.
+The `js/menu.js` script reads the JSON file and dynamically generates the menu.
 
-El archivo `js/menu.js` lee esta información y genera las tarjetas del menú.
+**Important:** Menu updates are currently performed manually through GitHub by editing the JSON file. No visual administration panel is available.
 
-**Importante:** los cambios de contenido se realizan directamente en el JSON desde GitHub, sin necesidad de editar JavaScript.
+### 5.2 Brand Information
 
-### Datos de marca
+**File:** `data/brand.json`
 
-Archivo: `data/brand.json`
+Stores centralized brand information used by the website's related features.
 
-Centraliza la información de marca utilizada por las funciones que requieren estos datos.
+### 5.3 Featured Dishes
 
-### Platillos destacados
+**File:** `data/favoritos.json`
 
-Archivo: `data/favoritos.json`
+Contains the featured dishes displayed on the home page.
 
-Contiene los platillos destacados que aparecen en la página de inicio.
+Each entry includes:
+- Dish name.
+- Description.
+- Price.
+- Image path.
+- Image alternative text.
 
-Permite modificar:
+The featured dishes are dynamically generated by `js/main.js`.
 
-- Nombre del platillo.
-- Descripción.
-- Precio.
-- Imagen.
-- Texto alternativo de la imagen.
-
-Los elementos se generan dinámicamente mediante `js/main.js`.
-
----
-
-## 6. Funcionalidades
-
-### Navegación
-- Encabezado compartido.
-- Navegación entre las cuatro páginas.
-- Menú desplegable para dispositivos móviles.
-- Indicador de página activa.
-
-### Página de inicio
-- Presentación de la marca.
-- Fotografías principales.
-- Sección de platillos destacados.
-- Información de identidad del restaurante.
-
-### Menú
-- Categorías y platillos generados desde JSON.
-- Descripciones, porciones y precios.
-- Presentación adaptable a dispositivos móviles.
-- Opción para preparar una versión imprimible del menú y guardarla como PDF.
-
-### Nosotros
-- Presentación de la marca.
-- Historia y valores.
-- Fotografías relacionadas con el concepto gastronómico.
-
-### Contacto
-- Información general del restaurante.
-- Horarios de atención.
-- Fotografías de Nuevo Laredo.
-- Enlace para explorar la zona en Google Maps.
-
-### Footer
-- Información del restaurante.
-- Enlaces a redes sociales.
-- Código QR que dirige directamente al menú digital.
-- Año actualizado automáticamente.
+Updating this file allows changes to the home page without editing `index.html`.
 
 ---
 
-## 7. Código QR del menú
+## 6. Main Features
 
-El footer incluye un código QR generado mediante una biblioteca JavaScript local.
+### Home Page
+- Restaurant introduction.
+- Brand presentation.
+- Main photography.
+- Dynamically generated featured dishes.
+- Responsive layout.
 
-Archivos involucrados:
+### Digital Menu
+- Menu categories and dishes loaded from JSON.
+- Dish descriptions and prices.
+- Image-based presentation.
+- Responsive design.
+- Printable menu version.
 
-- `js/qrcode.min.js`
-- `js/footer.js`
+### About Us
+- Brand story.
+- Restaurant identity.
+- Brand values.
+- Supporting photography.
+
+### Contact
+- General contact information.
+- Business hours.
+- Location information.
+- City photography slideshow.
+- External Google Maps link.
+
+### Shared Header
+- Reusable navigation component.
+- Brand logo and wordmark.
+- Desktop and mobile navigation.
+- Active page indication.
+
+### Shared Footer
+- Restaurant information.
+- Social media links.
+- Menu QR code.
+- Automatically updated copyright year.
+
+---
+
+## 7. Printable Menu and PDF
+
+The menu includes a print-friendly version generated through the browser's printing functionality.
+
+The process uses:
+- `js/menu-pdf.js`
+- `data/menu.json`
+- `data/brand.json`
+
+A separate print view is prepared using the menu and brand information.
+
+Visitors can then use the browser's print dialog to:
+- Save the menu as a PDF.
+- Print a physical copy.
+
+The PDF is not generated through a third-party PDF service or a direct jsPDF download.
+
+---
+
+## 8. QR Code
+
+The footer displays a QR code that directs visitors to the digital menu.
+
+Related files:
 - `components/footer.html`
+- `js/footer.js`
+- `js/qrcode.min.js`
 
-El código QR dirige a `menu.html`, independientemente de la página desde la que se consulte.
+The QR code is generated locally using the included JavaScript library.
 
-No requiere servicios externos para su generación.
+All website pages display the same menu destination.
 
 ---
 
-## 8. Redes sociales y contacto
+## 9. Social Media and Contact Links
 
-El footer incluye accesos a las siguientes plataformas:
-
+The footer includes links to:
 - Facebook
 - Instagram
 - YouTube
 - TikTok
 
-Los iconos se encuentran en `images/icons/` y utilizan versiones de 24 × 24 píxeles.
+Social media icons are stored in `images/icons/`.
 
-Los enlaces actuales dirigen a las páginas principales de cada plataforma y están preparados para abrirse en una pestaña nueva.
+The icons use 24 × 24 pixel assets and open external destinations in a new browser tab.
 
-El enlace de WhatsApp queda pendiente de configurar con el número comercial del restaurante.
-
----
-
-## 9. Tecnologías y dependencias
-
-El proyecto utiliza tecnologías web estándar:
-
-- **HTML5:** estructura y contenido.
-- **CSS3:** diseño, estilos y adaptación a diferentes pantallas.
-- **JavaScript:** navegación, componentes y generación dinámica de contenido.
-- **JSON:** almacenamiento de información del menú y platillos destacados.
-- **GitHub Pages:** publicación del sitio.
-- **QRCode.js:** generación local del código QR.
-
-No utiliza frameworks de frontend ni requiere una base de datos o servidor backend.
+WhatsApp integration is reserved for a future update once the restaurant's official business phone number is available.
 
 ---
 
-## 10. Desarrollo local
+## 10. Images and Static Assets
 
-Para trabajar con el proyecto en una computadora:
+All website images and visual resources are stored locally.
 
-1. Clonar el repositorio.
-2. Abrir la carpeta en Visual Studio Code.
-3. Ejecutar el sitio mediante Live Server.
+Main image directories:
+
+| Directory | Purpose |
+|---|---|
+| `images/logo/` | Brand identity assets |
+| `images/portada/` | Cover and presentation images |
+| `images/icons/` | Social media and interface icons |
+| `images/gallery/home/` | Home page photography |
+| `images/gallery/about/` | About page photography |
+| `images/gallery/contact/` | Contact page and city slideshow |
+
+When replacing an image, preserve its expected filename or update the corresponding path in the HTML or JSON file.
+
+---
+
+## 11. Technologies and Dependencies
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive layouts |
+| JavaScript | Interactions and dynamic content |
+| JSON | Centralized website data |
+| Git | Version control |
+| GitHub Pages | Website hosting |
+| QRCode.js | Local QR code generation |
+
+The project does not require:
+- PHP.
+- A backend server.
+- A database.
+- A frontend framework.
+- A third-party content management system.
+
+JavaScript must be enabled for dynamic website features to work.
+
+---
+
+## 12. Local Development
+
+To work on the project locally:
+
+1. Clone the repository.
+2. Open the project folder in Visual Studio Code.
+3. Install or enable the Live Server extension.
+4. Open `index.html` using Live Server.
 
 ```bash
 git clone https://github.com/vhtforge/nortebravo.git
 ```
 
-Es recomendable utilizar un servidor local porque los componentes HTML y los archivos JSON se cargan mediante `fetch()`.
+**Important:** Use a local development server instead of opening HTML files directly through `file://`.
 
-Abrir los archivos directamente con `file://` puede impedir que estas funciones trabajen correctamente.
+The website uses the Fetch API to load shared components and JSON files, which requires an appropriate local server environment.
 
 ---
 
-## 11. Publicación
+## 13. Deployment
 
-El sitio se publica mediante GitHub Pages desde la rama `main`.
+The website is hosted through GitHub Pages using the `main` branch.
 
-Para actualizar el sitio:
-
-1. Modificar los archivos necesarios.
-2. Guardar los cambios.
-3. Realizar commit.
-4. Enviar los cambios al repositorio remoto.
+To publish updates:
 
 ```bash
 git add .
-git commit -m "Descripción de los cambios"
+git commit -m "Describe your changes"
 git push origin main
 ```
 
-Una vez que GitHub Pages complete la publicación, los cambios estarán disponibles en el sitio.
+GitHub Pages automatically deploys the updated website after changes are pushed to the configured branch.
 
 ---
 
-## 12. Consideraciones
+## 14. Maintenance Guidelines
 
-- Mantener las rutas de imágenes actualizadas.
-- Respetar los nombres y extensiones reales de los archivos.
-- Validar la sintaxis de los archivos JSON antes de publicarlos.
-- No modificar los recursos originales de identidad visual.
-- Probar los cambios en dispositivos móviles y de escritorio.
-- Utilizar Live Server para las pruebas locales.
+To keep the website working correctly:
+
+- Validate JSON syntax before publishing changes.
+- Preserve existing file and folder names.
+- Check image paths after replacing assets.
+- Keep the brand identity files unchanged unless an official brand update is intended.
+- Test navigation on desktop and mobile devices.
+- Verify menu rendering after updating `menu.json`.
+- Check the print version after modifying menu or brand
+- Test the QR code after changing the menu URL.
+- Review external links periodically.
 
 ---
 
-## 13. Estado del proyecto
+## 15. Current Limitations & Future Improvements
 
-Proyecto en desarrollo y pruebas.
+The website is functional as a static website, but most content management and maintenance tasks are currently manual.
 
-Algunos datos de contacto y enlaces pueden permanecer como demostración hasta contar con la información comercial definitiva.
+Potential improvements include:
+
+| Area | Current Situation | Possible Improvement |
+|---|---|---|
+| Menu management | Manual JSON editing | Private visual menu editor |
+| Featured dishes | Manual JSON editing | Simplified content management |
+| Restaurant information | Manually maintained | Centralized administration |
+| Contact | Static information | Official WhatsApp integration |
+| Social media | General platform links | Official restaurant profiles |
+| Content updates | GitHub commits | Easier administration workflow |
+
+These improvements are optional future developments and are not currently implemented.
+
+The existing static architecture is intentionally kept simple to avoid unnecessary infrastructure and external dependencies.
+
+---
+
+## 16. Credits and Licenses
+
+Third-party assets, icons, fonts, and libraries should retain their respective attribution and licensing information when required.
+
+Project-specific brand assets and original website code belong to the Norte Bravo project.
+
+---
+
+## 17. Project Status
+
+**Status:** Functional static website — ongoing maintenance and improvements.
+
+Norte Bravo is designed to provide a simple, accessible digital presence for the restaurant while keeping its structure lightweight and maintainable.
 
 ---
 
 **VHTForge**
-
-
