@@ -792,6 +792,27 @@ body {
     min-height: 430px;
 }
 
+/* Redes sociales en footer */
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+}
+
+.social-links img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
 .map-placeholder {
     position: relative;
     width: 100%;
