@@ -9,6 +9,17 @@
     --color-copper: #B58A59;
     --color-olive: #697451;
     --color-white: #FFFFFF;
+
+    /* Tonos complementarios */
+    --color-cream-dark: #EBDDCA;
+    --color-text-secondary: #65564B;
+    --color-text-muted: #78685A;
+    --color-text-light: #D7C7B3;
+    --color-border: #D8C9B7;
+    --color-border-dark: #55443A;
+
+    /* RGB del color oscuro para transparencias */
+    --color-dark-rgb: 48, 37, 31;
 }
 
 /* Keep element dimensions predictable by including padding and borders */
@@ -46,9 +57,9 @@ body {
     background: linear-gradient(
     to bottom,
     var(--color-dark) 0%,
-    rgba(48, 37, 31, 0.90) 45%,
-    rgba(48, 37, 31, 0.65) 75%,
-    rgba(48, 37, 31, 0.25) 100%);
+    rgba(var(--color-dark-rgb), 0.90) 45%,
+    rgba(var(--color-dark-rgb), 0.65) 75%,
+    rgba(var(--color-dark-rgb), 0.25) 100%);
    
     /* border-bottom: 2px solid var(--color-copper);  En caso de quitar la tramsparencia */
 }
@@ -163,7 +174,7 @@ body {
         width: 100%;
         padding: 16px 20px;
         text-align: center;
-        border-top: 1px solid #55443A;
+        border-top: 1px solid var(--color-border-dark);
     }
 }
 
@@ -414,7 +425,7 @@ body {
 
 .featured-section {
     padding: 40px 7% 90px;
-    background-color: #EBDDCA;
+    background-color: var(--color-cream-dark);
 }
 
 .section-heading {
@@ -430,7 +441,7 @@ body {
 
 .section-heading p {
    
-    color: #65564B;
+    color: var(--color-text-secondary);
     font-size: 15px
 }
 
@@ -454,7 +465,7 @@ body {
     background-color: var(--color-cream);
     border-radius: 5px;
     overflow: hidden;
-    box-shadow: 0 5px 15px rgba(48, 37, 31, 0.10);
+    box-shadow: 0 5px 15px rgba(var(--color-dark-rgb), 0.10);
 }
 
 .dish-image {
@@ -488,7 +499,7 @@ body {
 .dish-info p {
     font-size: 14px;
     line-height: 1.6;
-    color: #65564B;
+    color: var(--color-text-secondary);
     min-height: 45px;
 }
 
@@ -574,7 +585,7 @@ body {
 
 .menu-category-heading p {
     margin-top: 8px;
-    color: #78685A;
+    color: var(--color-text-muted);
     font-size: 14px;
 }
 
@@ -586,7 +597,7 @@ body {
     align-items: flex-start;
     gap: 25px;
     padding: 20px 0;
-    border-bottom: 1px solid #D8C9B7;
+    border-bottom: 1px solid var(--color-border);
 }
 
 .dish-details {
@@ -600,7 +611,7 @@ body {
 }
 
 .dish-details p {
-    color: #78685A;
+    color: var(--color-text-muted);
     font-size: 14px;
     line-height: 1.5;
 }
@@ -709,7 +720,7 @@ body {
     margin: auto;
     padding-top: 20px;
 
-    border-top: 1px solid #55443A;
+    border-top: 1px solid var(--color-border-dark);
 
     display: flex;
     justify-content: space-between;
@@ -780,7 +791,7 @@ body {
 
 .contact-item {
     padding: 18px 0;
-    border-bottom: 1px solid #D8C9B7;
+    border-bottom: 1px solid var(--color-border);
 }
 
 .contact-item h3 {
@@ -790,7 +801,7 @@ body {
 }
 
 .contact-item p {
-    color: #65564B;
+    color: var(--color-text-secondary);
     line-height: 1.6;
 }
 
@@ -857,8 +868,8 @@ body {
 
     background: linear-gradient(
         to bottom,
-        rgba(48, 37, 31, 0.15),
-        rgba(48, 37, 31, 0.80)
+        rgba(var(--color-dark-rgb), 0.15),
+        rgba(var(--color-dark-rgb), 0.80)
     );
 }
 
@@ -881,7 +892,7 @@ body {
 }
 
 .map-placeholder p {
-    color: #D7C7B3;
+    color: var(--color-text-light);
     margin-bottom: 25px;
 }
 
@@ -945,7 +956,7 @@ body {
 }
 
 .hero-intro p {
-    color: #D7C7B3;
+    color: var(--color-text-light);
     font-size: 15px;
     line-height: 1.7;
 }
@@ -1007,7 +1018,7 @@ body {
 }
 
 .story-content p {
-    color: #65564B;
+    color: var(--color-text-secondary);
     font-size: 15px;
     line-height: 1.9;
     margin-bottom: 18px;
@@ -1017,7 +1028,7 @@ body {
 
 .values-section {
     padding: 85px 7%;
-    background-color: #EBDDCA;
+    background-color: var(--color-cream-dark);
 }
 
 .values-grid {
@@ -1048,7 +1059,7 @@ body {
 }
 
 .value-card p {
-    color: #65564B;
+    color: var(--color-text-secondary);
     font-size: 14px;
     line-height: 1.8;
 }
@@ -1067,7 +1078,7 @@ body {
     /* background-color: var(--color-dark); Sin degradado */
     background: linear-gradient(
     to bottom,
-    #EBDDCA 0%,
+    var(--color-cream-dark) 0%,
     #A99A83 35%,
     #665648 70%,
     var(--color-dark) 100%
