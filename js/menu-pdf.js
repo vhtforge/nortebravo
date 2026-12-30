@@ -43,7 +43,7 @@ async function prepareMenuForPrint() {
         }
 
         // Rutas de recursos del sitio
-        const stylesheet = new URL("css/styles.css", window.location.href).href;
+        const stylesheet = new URL("css/variables.css", window.location.href).href;
         const emblem = new URL("images/logo/logo_m.png", window.location.href).href;
         const wordmark = new URL("images/logo/wordmark_xs.png", window.location.href).href;
 
