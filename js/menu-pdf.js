@@ -239,6 +239,12 @@ async function prepareMenuForPrint() {
             })
         );
 
+
+// Abrir diálogo de impresión
+printWindow.focus();
+printWindow.print();        
+
+        
         // Obtener contenedor del menú impreso
         const printContainer = printWindow.document.getElementById("print-menu");
 
