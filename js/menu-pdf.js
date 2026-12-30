@@ -227,17 +227,17 @@ async function prepareMenuForPrint() {
 
         printWindow.document.close();
         
-// Esperar a que carguen las imágenes
-await Promise.all(
-    Array.from(printWindow.document.images).map(img => {
-        if (img.complete) return Promise.resolve();
+        // Esperar a que carguen las imágenes
+        await Promise.all(
+            Array.from(printWindow.document.images).map(img => {
+                if (img.complete) return Promise.resolve();
 
-        return new Promise(resolve => {
-            img.onload = resolve;
-            img.onerror = resolve;
-        });
-    })
-);
+                return new Promise(resolve => {
+                    img.onload = resolve;
+                    img.onerror = resolve;
+                });
+            })
+        );
 
         // Obtener contenedor del menú impreso
         const printContainer = printWindow.document.getElementById("print-menu");
