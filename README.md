@@ -314,7 +314,6 @@ Algunos datos de contacto y enlaces pueden permanecer como demostración hasta c
 
 ---
 
-**NORTE BRAVO — CARNES & PARRILLADAS**
+**VHTForge**
 
-*El fuego reúne, el sabor permanece.*
 
