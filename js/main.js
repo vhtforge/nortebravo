@@ -202,8 +202,19 @@ async function initializeFeaturedDishes() {
         });
 
     } catch (error) {
-        console.error("Error al cargar los favoritos:", error);
-    }
+    console.error("Error al cargar los favoritos:", error);
+
+    // Show fallback image if featured dishes cannot be loaded
+    container.innerHTML = `
+        <div class="featured-fallback">
+            <img
+                src="images/gallery/home/favoritos-fallback.jpeg"
+                alt="Selección de platillos Norte Bravo">
+        </div>
+    `;
+
+    container.querySelector(".featured-fallback").style.display = "block";
+}
 }
 
 
