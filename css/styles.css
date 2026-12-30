@@ -20,6 +20,10 @@
 
     /* RGB del color oscuro para transparencias */
     --color-dark-rgb: 48, 37, 31;
+
+   /* TIPOGRAFÍAS */
+   --font-primary: Arial, sans-serif;
+   --font-secondary: Georgia, serif;
 }
 
 /* Keep element dimensions predictable by including padding and borders */
