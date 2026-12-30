@@ -227,22 +227,9 @@ async function prepareMenuForPrint() {
 
         printWindow.document.close();
         
-        // Esperar a que carguen las imágenes
-        await Promise.all(
-            Array.from(printWindow.document.images).map(img => {
-                if (img.complete) return Promise.resolve();
-
-                return new Promise(resolve => {
-                    img.onload = resolve;
-                    img.onerror = resolve;
-                });
-            })
-        );
 
 
-// Abrir diálogo de impresión
-printWindow.focus();
-printWindow.print();        
+
 
         
         // Obtener contenedor del menú impreso
@@ -359,6 +346,26 @@ printWindow.print();
                 });
             // Termina código QR
 
+
+
+        // Esperar a que carguen las imágenes
+        await Promise.all(
+            Array.from(printWindow.document.images).map(img => {
+                if (img.complete) return Promise.resolve();
+
+                return new Promise(resolve => {
+                    img.onload = resolve;
+                    img.onerror = resolve;
+                });
+            })
+        );
+
+
+// Abrir diálogo de impresión
+printWindow.focus();
+printWindow.print();
+
+        
         console.log("Marca cargada:", brandData);
         console.log("Categorías cargadas:", menuData.length);
 
