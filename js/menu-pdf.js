@@ -164,33 +164,31 @@ async function prepareMenuForPrint() {
                     }
 
 
-.print-qr {
-    break-inside: avoid;
-    text-align: center;
-    margin-top: 30px;
-    padding-top: 15px;
-    border-top: 1px solid var(--color-border);
-}
+                    .print-qr {
+                        break-inside: avoid;
+                        text-align: center;
+                        margin-top: 30px;
+                        padding-top: 15px;
+                        border-top: 1px solid var(--color-border);
+                    }
 
-.print-qr p {
-    font-family: var(--font-primary);
-    font-size: 9px;
-    letter-spacing: 1.5px;
-    color: var(--color-text-secondary);
-    margin-bottom: 8px;
-}
+                    .print-qr p {
+                        font-family: var(--font-primary);
+                        font-size: 9px;
+                        letter-spacing: 1.5px;
+                        color: var(--color-text-secondary);
+                        margin-bottom: 8px;
+                    }
 
-#print-menu-qr {
-    display: flex;
-    justify-content: center;
-}
+                    #print-menu-qr {
+                        display: flex;
+                        justify-content: center;
+                    }
 
-#print-menu-qr img {
-    width: 120px;
-    height: 120px;
-}
-
-
+                    #print-menu-qr img {
+                        width: 120px;
+                        height: 120px;
+                    }
                     
                 </style>
 
