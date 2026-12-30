@@ -211,8 +211,9 @@ body {
 
 .hero-slogan {
     font-family: Georgia, serif;
-    font-size: clamp(20px, 3vw, 36px);
+    font-size: 15px;
     font-style: italic;
+    font-weight: bold;
     line-height: 1.4;
     margin-bottom: 35px;
 }
