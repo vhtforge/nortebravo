@@ -177,8 +177,7 @@ body {
 ================================= */
 
 .hero {
-    /* min-height: calc(100vh - 85px); */
-    height: 370px;
+    min-height: calc(100vh - 85px);
     padding: 60px 7%;
     display: grid;
     grid-template-columns: 1fr 1.1fr;
