@@ -306,6 +306,16 @@ printQR.appendChild(qrImage);
 
 printWindow.document.body.appendChild(printQR);
 
+// Generar QR del menú digital
+new QRCode(qrImage, {
+    text: new URL("menu.html", window.location.href).href,
+    width: 120,
+    height: 120,
+    colorDark: "#30251F",
+    colorLight: "#FFFFFF",
+    correctLevel: QRCode.CorrectLevel.H
+});
+
             
         });
 
