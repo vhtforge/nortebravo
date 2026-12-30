@@ -420,12 +420,8 @@ body {
 }
 
 .section-heading {
-    height: 370px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
     text-align: center;
+    margin-bottom: 50px
 }
 
 .section-heading h2 {
