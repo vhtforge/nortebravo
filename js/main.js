@@ -63,6 +63,15 @@ async function initializePage() {
         "components/footer.html"
     );
 
+
+    // Funciones de impresión exclusivas del menú
+    const currentPage = window.location.pathname.split("/").pop();
+
+    if (currentPage === "menu.html") {
+        await loadScript("js/menu-pdf.js");
+    }    
+
+    
     initializeNavigation();
     setActiveNavigation();
     initializeCitySlideshow();
