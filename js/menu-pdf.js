@@ -199,6 +199,96 @@ async function prepareMenuForPrint() {
 
         printWindow.document.close();
         
+
+
+        // Obtener contenedor del menú impreso
+        const printContainer = printWindow.document.getElementById("print-menu");
+
+        // Recorrer las categorías
+        menuData.forEach(category => {
+
+            const categoryElement = printWindow.document.createElement("section");
+            categoryElement.className = "menu-category";
+
+            // Nombre de categoría
+            const title = printWindow.document.createElement("h2");
+            title.textContent = category.category;
+            categoryElement.appendChild(title);
+
+            // Descripción de categoría
+            if (category.description) {
+
+                const description = printWindow.document.createElement("p");
+                description.className = "category-description";
+                description.textContent = category.description;
+
+                categoryElement.appendChild(description);
+            }
+
+            // Nota especial de categoría
+            if (category.note) {
+
+                const note = printWindow.document.createElement("p");
+                note.className = "category-note";
+                note.textContent = category.note;
+
+                categoryElement.appendChild(note);
+            }
+
+            // Recorrer platillos
+            category.dishes.forEach(dish => {
+
+                const dishElement = printWindow.document.createElement("article");
+                dishElement.className = "dish";
+
+                // Nombre y precio
+                const heading = printWindow.document.createElement("div");
+                heading.className = "dish-heading";
+
+                const name = printWindow.document.createElement("span");
+                name.textContent = dish.name;
+
+                heading.appendChild(name);
+
+                if (dish.price !== undefined) {
+
+                    const price = printWindow.document.createElement("span");
+                    price.textContent =
+                        `${dish.pricePrefix || ""}$${dish.price}`;
+
+                    heading.appendChild(price);
+                }
+
+                dishElement.appendChild(heading);
+
+                // Porción
+                if (dish.portion) {
+
+                    const portion = printWindow.document.createElement("div");
+                    portion.className = "dish-portion";
+                    portion.textContent = dish.portion;
+
+                    dishElement.appendChild(portion);
+                }
+
+                // Descripción del platillo
+                if (dish.description) {
+
+                    const detail = printWindow.document.createElement("p");
+                    detail.className = "dish-description";
+                    detail.textContent = dish.description;
+
+                    dishElement.appendChild(detail);
+                }
+
+                categoryElement.appendChild(dishElement);
+
+            });
+
+            printContainer.appendChild(categoryElement);
+
+        });
+
         
         
         console.log("Marca cargada:", brandData);
