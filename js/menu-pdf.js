@@ -343,27 +343,23 @@ async function prepareMenuForPrint() {
                 colorDark: "#30251F",
                 colorLight: "#FFFFFF",
                 correctLevel: QRCode.CorrectLevel.H
-                });
-            // Termina código QR
+                });    // Termina código QR
 
 
+            // Esperar a que carguen las imágenes
+            await Promise.all(
+                Array.from(printWindow.document.images).map(img => {
+                    if (img.complete) return Promise.resolve();
+                    return new Promise(resolve => {
+                        img.onload = resolve;
+                        img.onerror = resolve;
+                    });
+                })
+            );
 
-        // Esperar a que carguen las imágenes
-        await Promise.all(
-            Array.from(printWindow.document.images).map(img => {
-                if (img.complete) return Promise.resolve();
-
-                return new Promise(resolve => {
-                    img.onload = resolve;
-                    img.onerror = resolve;
-                });
-            })
-        );
-
-
-// Abrir diálogo de impresión
-printWindow.focus();
-printWindow.print();
+            // Abrir diálogo de impresión
+            printWindow.focus();
+            printWindow.print();
 
         
         console.log("Marca cargada:", brandData);
