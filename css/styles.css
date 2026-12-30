@@ -932,7 +932,7 @@ body {
     font-family: Georgia, serif;
     font-size: clamp(30px, 5vw, 50px);
     line-height: 1.2;
-    margin: 22px 0;
+    margin: 20px 0;
 }
 
 .hero-intro p {
