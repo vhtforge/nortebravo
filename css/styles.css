@@ -445,14 +445,6 @@ body {
     font-size: 15px
 }
 
-/* .featured-section .section-heading {
-    height: 210px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-} */
-
 .featured-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
