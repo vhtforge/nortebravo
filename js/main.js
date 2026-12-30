@@ -98,6 +98,8 @@ function initializeNavigation() {
 }
 
 
+
+
 // Identificar la página actual
 function setActiveNavigation() {
 
@@ -125,6 +127,8 @@ function setActiveNavigation() {
 }
 
 
+
+
 // Carrusel de fotografías de Contacto
 function initializeCitySlideshow() {
 
@@ -145,12 +149,6 @@ function initializeCitySlideshow() {
     }, 5000);
 
 }
-
-
-
-
-
-
 
 
 
