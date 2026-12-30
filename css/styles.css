@@ -413,7 +413,7 @@ body {
 ================================= */
 
 .featured-section {
-    padding: 0px 7%;
+    padding: 90px 7%;
     background-color: #EBDDCA;
 }
 
@@ -434,13 +434,13 @@ body {
     font-size: 15px
 }
 
-.featured-section .section-heading {
+/* .featured-section .section-heading {
     height: 210px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-}
+} */
 
 .featured-grid {
     display: grid;
