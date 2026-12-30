@@ -287,6 +287,26 @@ async function prepareMenuForPrint() {
 
             printContainer.appendChild(categoryElement);
 
+
+// =================================
+// QR DEL MENÚ DIGITAL
+// =================================
+
+const printQR = printWindow.document.createElement("section");
+printQR.className = "print-qr";
+
+const qrTitle = printWindow.document.createElement("p");
+qrTitle.textContent = "CONSULTA NUESTRO MENÚ DIGITAL";
+
+const qrImage = printWindow.document.createElement("div");
+qrImage.id = "print-menu-qr";
+
+printQR.appendChild(qrTitle);
+printQR.appendChild(qrImage);
+
+printWindow.document.body.appendChild(printQR);
+
+            
         });
 
         
