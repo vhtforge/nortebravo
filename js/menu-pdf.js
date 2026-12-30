@@ -19,8 +19,32 @@ async function prepareMenuForPrint() {
 
     console.log("Preparando menú para impresión...");
 
-}
+    try {
 
+        const [brandResponse, menuResponse] = await Promise.all([
+            fetch("data/brand.json"),
+            fetch("data/menu.json")
+        ]);
+
+        if (!brandResponse.ok || !menuResponse.ok) {
+            throw new Error("No se pudieron cargar los archivos JSON.");
+        }
+
+        const brandData = await brandResponse.json();
+        const menuData = await menuResponse.json();
+
+        console.log("Marca cargada:", brandData);
+        console.log("Categorías cargadas:", menuData.length);
+
+    } catch (error) {
+
+        console.error("Error al preparar la impresión:", error);
+
+        alert("No fue posible preparar el menú para impresión.");
+
+    }
+
+}
 
 // Inicializar
 initializeMenuPrint();
