@@ -435,7 +435,7 @@ body {
 }
 
 .featured-section .section-heading {
-    height: 220px;
+    height: 210px;
     display: flex;
     flex-direction: column;
     justify-content: center;
