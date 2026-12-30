@@ -1,30 +1,8 @@
 /* =================================
    STEAKHOUSE - ESTILOS GENERALES
 ================================= */
+@import url("variables.css");
 
-:root {
-    --color-dark: #30251F;
-    --color-cream: #F4E8D6;
-    --color-terracotta: #A65D3B;
-    --color-copper: #B58A59;
-    --color-olive: #697451;
-    --color-white: #FFFFFF;
-
-    /* Tonos complementarios */
-    --color-cream-dark: #EBDDCA;
-    --color-text-secondary: #65564B;
-    --color-text-muted: #78685A;
-    --color-text-light: #D7C7B3;
-    --color-border: #D8C9B7;
-    --color-border-dark: #55443A;
-
-    /* RGB del color oscuro para transparencias */
-    --color-dark-rgb: 48, 37, 31;
-
-   /* TIPOGRAFÍAS */
-   --font-primary: Arial, sans-serif;
-   --font-secondary: Georgia, serif;
-}
 
 /* Keep element dimensions predictable by including padding and borders */
 * {
