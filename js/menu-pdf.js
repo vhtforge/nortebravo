@@ -289,8 +289,6 @@ async function prepareMenuForPrint() {
 
             });
             
-        });
-
 
         // =================================
         // QR DEL MENÚ DIGITAL
@@ -314,6 +312,7 @@ async function prepareMenuForPrint() {
             colorDark: "#30251F",
             colorLight: "#FFFFFF",
             correctLevel: QRCode.CorrectLevel.H
+            });
         // Termina código QR
 
         console.log("Marca cargada:", brandData);
