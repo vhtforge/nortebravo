@@ -328,30 +328,30 @@ async function prepareMenuForPrint() {
             });
             
 
-        // =================================
-        // QR DEL MENÚ DIGITAL
-        // =================================
+            // =================================
+            // QR DEL MENÚ DIGITAL
+            // =================================
 
-        const printQR = printWindow.document.createElement("section");
-        printQR.className = "print-qr";
-        const qrTitle = printWindow.document.createElement("p");
-        qrTitle.textContent = "CONSULTA NUESTRO MENÚ DIGITAL";
-        const qrImage = printWindow.document.createElement("div");
-        qrImage.id = "print-menu-qr";
-        printQR.appendChild(qrTitle);
-        printQR.appendChild(qrImage);
-        printWindow.document.body.appendChild(printQR);
+            const printQR = printWindow.document.createElement("section");
+            printQR.className = "print-qr";
+            const qrTitle = printWindow.document.createElement("p");
+            qrTitle.textContent = "CONSULTA NUESTRO MENÚ DIGITAL";
+            const qrImage = printWindow.document.createElement("div");
+            qrImage.id = "print-menu-qr";
+            printQR.appendChild(qrTitle);
+            printQR.appendChild(qrImage);
+            printWindow.document.body.appendChild(printQR);
 
-        // Generar QR del menú digital
-        new QRCode(qrImage, {
-            text: new URL("menu.html", window.location.href).href,
-            width: 120,
-            height: 120,
-            colorDark: "#30251F",
-            colorLight: "#FFFFFF",
-            correctLevel: QRCode.CorrectLevel.H
-            });
-        // Termina código QR
+            // Generar QR del menú digital
+            new QRCode(qrImage, {
+                text: new URL("menu.html", window.location.href).href,
+                width: 120,
+                height: 120,
+                colorDark: "#30251F",
+                colorLight: "#FFFFFF",
+                correctLevel: QRCode.CorrectLevel.H
+                });
+            // Termina código QR
 
         console.log("Marca cargada:", brandData);
         console.log("Categorías cargadas:", menuData.length);
