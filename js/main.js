@@ -78,12 +78,14 @@ async function initializePage() {
     initializeFeaturedDishes();
 }
 
+
 // Menú móvil
 function initializeNavigation() {
 
     const toggle = document.getElementById("menu-toggle");
     const nav = document.getElementById("main-nav");
 
+    // Abrir y cerrar menú con el botón
     toggle.addEventListener("click", () => {
 
         const isOpen = nav.classList.toggle("show");
@@ -95,7 +97,22 @@ function initializeNavigation() {
             isOpen ? "Cerrar menú" : "Abrir menú"
         );
     });
+
+    // Cerrar menú al desplazar la página
+    window.addEventListener("scroll", () => {
+
+        if (nav.classList.contains("show")) {
+
+            nav.classList.remove("show");
+
+            toggle.setAttribute("aria-expanded", "false");
+            toggle.setAttribute("aria-label", "Abrir menú");
+
+        }
+
+    }, { passive: true });
 }
+
 
 
 
