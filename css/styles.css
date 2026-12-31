@@ -122,6 +122,12 @@ body {
 
 @media (max-width: 768px) {
 
+
+.footer-link { /* _ */
+    text-align: center;
+}
+
+   
     .header-container {
         min-height: 75px;
         padding: 0 20px;
@@ -602,11 +608,9 @@ body {
 
 @media (max-width: 768px) {
 
-@media (max-width: 768px) {
     .hero-intro {
         padding: 55px 20px 40px;
     }
-}
 
     .menu-container {
         padding: 40px 22px 65px;
@@ -729,6 +733,10 @@ body {
     .footer-brand .brand {
         align-items: center;
     }
+
+   .footer-link { /* _ */
+    text-align: center;
+   }
 }
 
 
