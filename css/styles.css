@@ -779,6 +779,12 @@ body {
     line-height: 1.6;
 }
 
+.contact-item a {
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+    text-decoration: none; /* Quita el subrayado */
+}
+
 .contact-item small {
     display: block;
     margin-top: 5px;
